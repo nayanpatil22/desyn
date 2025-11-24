@@ -17,7 +17,7 @@ export default function Footer() {
           <Link href="/contact" className="mt-12 text-xl font-space uppercase tracking-widest hover:line-through cursor-pointer w-fit">Start a Project ↗</Link>
         </div>
         <div className="flex gap-16 mt-12 md:mt-4 font-space uppercase text-sm tracking-widest">
-          <div className="flex flex-col gap-4"><span className="opacity-50 mb-4 block">[Desyn HQ]</span><p>Pune, India</p><a href="mailto:hello@desyn.com" className="hover:underline mt-4">hello@desyn.com</a></div>
+          <div className="flex flex-col gap-4"><span className="opacity-50 mb-4 block">[Desyn HQ]</span><p>Pune, India</p><a href="desynstudioin@gmail.com" className="hover:underline mt-4">hello@desyn.com</a></div>
         </div>
       </div>
       <div className="border-t border-black py-6 mt-12 overflow-hidden whitespace-nowrap flex">
